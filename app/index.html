@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlowe Ledger — Household Budget</title>
+<meta name="description" content="A household budget site for the Marlowe family: track spending, keep budgets, and save toward goals — all in the browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect x="4" y="3" width="24" height="26" rx="3" fill="#1E4D3B"/><rect x="8" y="8" width="16" height="2" fill="#C08A2C"/><rect x="8" y="13" width="16" height="2" fill="#F6F3EA"/><rect x="8" y="18" width="10" height="2" fill="#F6F3EA"/><rect x="8" y="23" width="13" height="2" fill="#F6F3EA"/></svg>
+      </span>
+      <span class="brand-text"><strong>Marlowe Ledger</strong><small id="householdName">The Marlowe Household</small></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+    <div class="top-controls">
+      <label class="month-picker">Month
+        <select id="monthSelect" aria-label="Choose month">
+          <option value="2026-11">November 2026</option>
+          <option value="2026-10">October 2026</option>
+        </select>
+      </label>
+      <button class="btn ghost small" type="button" id="resetData">Reset sample data</button>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="page" aria-live="polite"></main>
+
+<footer class="page-foot">
+  <p><span id="monthName">November 2026</span> · Marlowe Ledger is a sample household budget site. Your edits are saved in this browser only — nothing leaves your device.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
